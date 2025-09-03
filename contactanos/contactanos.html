@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Toyota Colombia</title>
+    <link rel="stylesheet" href="Contactanos.CSS">
+</head>
+<body>
+    
+   
+    <header>
+
+
+        <div class="logo">
+            <a href="../inicio_pagina_nueva/inicio.html"> <img
+                src="imagenes_contactanos/logo_toyota_svg.svg" alt="Toyota Logo"></a>
+        </div>
+        <nav>
+
+            <ul>
+                <li><a href="../index.html">Vehículos</a></li>
+                <li><a href="../puntos de venta/puntos.html">Puntos de Venta</a></li>
+
+
+            </ul>
+        </nav>
+    </header>
+    <section class="car-details">
+        <h1>Yaris</h1>
+        <div class="car-image">
+            <!-- Imagen del auto que cambiará según el color -->
+            <img id="carImg" src="imagenes_contactanos/Captura de pantalla 2024-10-06 192731.png"
+                alt="Toyota Yaris Blanco">
+        </div>
+    </section>
+
+    <div class="contact-container">
+        <h2>DÉJANOS TUS DATOS</h2>
+        <form action="#" method="post" class="contact-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" required>
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="tipo-doc">Tipo de Documento</label>
+                    <select id="tipo-doc" name="tipo-doc" required>
+                        <option value="">-- Seleccionar --</option>
+                        <option value="cc">Cédula de Ciudadanía</option>
+                        <option value="ce">Cédula de Extranjería</option>
+                        <option value="pasaporte">Pasaporte</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="doc-id">Documento de Identidad</label>
+                    <input type="text" id="doc-id" name="doc-id" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="ciudad">Ciudad</label>
+                    <select id="ciudad" name="ciudad" required>
+                        <option value="">-- Seleccionar --</option>
+                        <option value="bogota">Bogotá</option>
+                        <option value="medellin">Medellín</option>
+                        <option value="cali">Cali</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="direccion">Dirección</label>
+                    <input type="text" id="direccion" name="direccion" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fijo">Teléfono Fijo</label>
+                    <input type="text" id="fijo" name="fijo">
+                </div>
+                <div class="form-group">
+                    <label for="celular">Celular</label>
+                    <input type="text" id="celular" name="celular" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <input type="checkbox" id="autorizacion" name="autorizacion" required>
+                <label for="autorizacion">Autorizas usar tus datos personales</label>
+            </div>
+
+            <button type="submit" class="submit-btn">ENVIAR</button>
+        </form>
+    </div>
+
+
+</body>
+
+<footer class="footer-main ">
+    <section>
+        <h4>©Copyright Derechos reservados Diseño Web I CBN</h4>
+    </section>
+    <section>
+        <h1>Contacto e Informacion</h1>
+        <ul>
+            <li><strong>Contacto: </strong> 301 000 0000</li>
+            <li><strong>Email: </strong> miempresa@gmail.com</li>
+            <li><strong>Dirección: </strong> Cll 40 # 14-43</li>
+            <li><strong>Fijo: </strong> 605 4556677</li>
+        </ul>
+    </section>
+    <section>
+        <h1>Redes sociales</h1>
+        <ul >
+            <a href="https://www.facebook.com/ToyotaColombia"><li><img src="imagenes_contactanos/facebook_icon.svg" alt=""></li></a>
+           <a href="https://www.instagram.com/toyotacolombia/"><li><img src="imagenes_contactanos/instagram_icon.svg" alt=""></li></a>
+           <a href="https://www.youtube.com/user/ToyotaenColombia"><li><img src="imagenes_contactanos/youtube_icon.svg" alt=""></li></a>
+           <a href="https://x.com/ToyotaCol"><li><img src="imagenes_contactanos/Logo_X_.svg" alt=""></li></a>
+       </ul>
+   </section>
+    </section>
+</footer>
+<footer class="monserrat">
+    <h4 style="text-align: center;">©Copyright Desarrollo Grupo B</h4>
+</footer>
+
+<script src="Conctactanos.JS"></script>
+
+</html>

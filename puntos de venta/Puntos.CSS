@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4f4f4;
+    padding: 10px 20px;
+    position: fixed; /* Fijo */
+    top: 0; /* Siempre pegado a la parte superior */
+    left: 0;
+    width: 100%; /* Ocupa todo el ancho */
+    z-index: 1000; /* Para asegurarte de que se superpone sobre otros elementos */
+}
+
+header .logo img {
+    width: 250px;
+    padding-left: 50px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: red;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+
+.mapa {
+    width: 50%;
+    height: 500px;
+    margin: 20px auto;
+    background-color: #ccc;
+    position: relative;
+    margin-top: 70px;
+}
+
+.mapa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.concesionarios {
+    padding: 20px;
+    text-align: center;
+}
+
+.ciudad-list {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.ciudad-list li {
+    padding: 10px 20px;
+    background-color: #fff;
+    margin-bottom: 5px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.ciudad-list li:hover {
+    background-color: #eee;
+}
+
+.info p {
+    font-size: 16px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+/* Estilos para la ventana flotante */
+.flotante {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70%;
+    height: 80%;
+  
+    z-index: 1000;
+  
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.flotante img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: #000;
+    font-size: 24px;
+    cursor: pointer;
+    background-color: #fff;
+    border: none;
+    outline: none;
+    padding: 5px;
+    border-radius: 50%;
+}
+
+/* Fondo oscuro detrás del modal */
+.fondo-oscuro {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 999;
+}
+
+/* Footer */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border-bottom: solid #fff 2px;
+}
+
+footer h1 {
+    color: #ffcc00;
+}
+
+section ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    height: 100%;
+    margin-top: 0px;
+}
+
+footer section:nth-child(3) ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row; /* Disposición vertical para los íconos */
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Espaciado entre los íconos */
+    margin-top: 0px;
+}
+
+section ul img {
+    width: 40px;
+}
+
+@media (max-width: 600px) {
+    header {
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    header .logo {
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    header .logo img {
+        width: 200px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .destacados-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin: 10px;
+    }
+
+    .destacado {
+        padding: 10px;
+    }
+
+    /* Ajustar el tamaño de la imagen en el slider */
+    .slider {
+        width: 100%;
+        height: 150px; /* Se ajusta dinámicamente al contenido */
+        overflow: hidden;
+    }
+
+    .slider img {
+        width: 100%; /* Ocupa todo el ancho disponible */
+        height: auto; /* Mantiene la proporción de la imagen */
+        display: block; /* Asegura que la imagen se muestre */
+        object-fit: cover; /* Cubre el contenedor sin deformarse */
+    }
+
+    /* Ajuste del modal en pantallas pequeñas */
+    .modal-content {
+        width: 90%;
+    }
+
+    /* Ajuste del botón */
+    .open-modal-btn {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 10px;
+    }
+
+    section ul {
+        margin-top: -10px;
+        gap: 10px;
+        margin-bottom: 4rem;
+    }
+}

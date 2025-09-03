@@ -1,0 +1,484 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4f4f4;
+    padding: 10px 20px;
+    position: fixed; /* Fijo */
+    top: 0; /* Siempre pegado a la parte superior */
+    left: 0;
+    width: 100%; /* Ocupa todo el ancho */
+    z-index: 1000; /* Para asegurarte de que se superpone sobre otros elementos */
+}
+
+header .logo img {
+    width: 250px;
+    padding-left: 50px;
+
+}
+.slider {
+    position: relative;
+    width: 100%;
+    height: 800px;
+    overflow: hidden;
+    
+
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+    
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+ 
+}
+
+nav ul li {
+    display: inline;
+    display: flex;
+    
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+  
+}
+
+nav ul li a:hover {
+    color: red;
+    font-size: 16px;
+}
+.caracteristicas{
+    text-align: center;
+    
+}
+
+.caracteristicas h2{
+    color: #000;
+
+}
+
+.caracteristicas li {
+    margin-top: 1rem;
+    
+}
+
+.car-details {
+    text-align: center;
+    padding: 80px 20px;
+    
+}
+
+.car-details h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.car-image img {
+    width: 400px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+/* Efecto hover para hacer zoom en la imagen del auto */
+.car-image img:hover {
+    transform: scale(1.05);
+}
+
+.color-options {
+    margin-top: 20px;
+}
+
+.color-options h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.colors {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.color {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #000;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+/* Efecto hover para agrandar los círculos de colores */
+.color:hover {
+    transform: scale(1.2);
+}
+
+.blue { background-color: #094b8e; }
+.white { background-color: #ffffff; }
+.gray { background-color: #989898; }
+
+
+
+
+
+
+
+.models {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.models h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.model-options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.model img {
+    width: 200px;
+    height: auto;
+}
+
+.model p {
+    margin-top: 10px;
+    font-size: 18px;
+   
+
+    
+}
+
+.garantia {
+    background-color: #f4f4f4;
+    color: #000;
+    padding: 30px;
+    text-align: center;
+    padding-left: 300px;
+    padding-right: 300px;
+    
+}
+
+.garantia .warranty {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.garantia .warranty img {
+    width: 200px;
+    height: 100px;
+}
+/* Footer */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    
+    
+}
+footer section img{
+    
+    height: 40px;
+    width: 40px;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border-bottom: solid #fff 2px;
+    
+    
+}
+
+footer h1{
+    color: #ffcc00;
+}
+section ul{
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 2rem;
+	height: 100%;
+	margin-top: 0px;
+  }
+
+/* Modificación de la sección de redes sociales en el footer */
+footer section:nth-child(3) ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row; /* Disposición vertical para los íconos */
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Espaciado entre los íconos */
+    margin-top: 0px;
+
+}
+
+#button{
+	
+	background-color: rgb(252, 45, 45);
+	width: 10%;
+	height: 3rem;
+	padding: 8px;
+	border-radius: 19px;
+	border-width: 3px;
+	margin: auto;
+	margin-top: 33px;
+	text-align: center;
+	cursor: pointer;
+    color: #000;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    
+}
+/* Estilos para el botón de precios */
+#button-precios {
+    text-align: center;
+    margin-top: 20px;
+   
+   
+}
+
+#openModalBtn {
+    padding: 10px 20px;
+    background-color:rgb(252, 45, 45);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    border-width: 3px;
+    border-radius: 19px;
+    
+    
+    
+}
+
+
+/* Estilos del modal */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 120%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo oscuro */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenido del modal */
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+    margin: auto;
+    
+}
+
+/* Botón de cerrar */
+.close {
+    color: red;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    cursor: pointer;
+}
+
+/* Estilos de la tabla dentro del modal */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 5rem;
+    flex-direction: column;
+    
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    
+    border-bottom: #fff solid 20px ;
+    
+
+}
+
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    border-bottom: #fff solid 20px ;
+    
+    
+}
+.negroo{
+    background-color: #474545;
+    color: #fff;
+}
+.rojoo{
+    background-color: rgb(177, 61, 61);
+    color: #fff;
+}
+.griss{
+    background-color: #b0acac;
+    
+}
+
+
+/* Media query para celulares (pantallas hasta 600px) */
+@media (max-width: 600px) {
+    header {
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    header .logo {
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    header .logo img {
+        width: 200px;
+        
+    }
+    #button{
+	
+        
+        width: 40%;
+     
+        
+    }
+    .car-image img {
+        width: 300px;
+        
+    }
+   
+
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .destacados-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin: 10px;
+    }
+
+    .destacado {
+        padding: 10px;
+    }
+
+    /* Ajustar el tamaño de la imagen en el slider */
+    .slider {
+        width: 100%;
+        height: 200px; /* Se ajusta dinámicamente al contenido */
+        overflow: hidden;
+    }
+    .model img {
+        width: 150px;
+        height: auto;
+    }
+    
+
+    .slider img {
+        width: 100%; /* Ocupa todo el ancho disponible */
+        height: auto; /* Mantiene la proporción de la imagen */
+        display: block; /* Asegura que la imagen se muestre */
+        object-fit: cover; /* Cubre el contenedor */
+    }
+
+    footer {
+        padding: 10px;
+    }
+    section ul{
+       
+       margin-top: -10px;
+       gap: 10px;
+       
+       margin-bottom: 4rem;
+       
+        
+       
+      }
+      .garantia {
+        
+        
+        padding: 30px;
+        text-align: center;
+        
+        
+    }
+
+    .modal-content {
+           font-size: 7px;
+           
+    }
+
+    #button {
+        flex-direction: column; /* Cambia a columna en pantallas pequeñas */
+    }
+
+  
+ 
+   
+}
+
+
+
+h2{
+    color: #fff;
+    
+}
+a{
+    text-decoration: none;
+}
+

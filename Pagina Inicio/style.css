@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+	box-sizing: border-box;
+    font-family: lato;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    padding-top: 15px;
+}
+
+.slider-frame {
+	width: 100%;
+    height: 700px;
+	margin: 0;
+	overflow: hidden;
+
+}
+
+.slider-frame ul {
+	display: flex;
+	padding: 0;
+	width: 400%;
+	
+	animation: slide 20s infinite alternate ease-in-out;
+}
+
+.slider-frame li {
+	width: 100%;
+	list-style: none;
+}
+
+.slider-frame img {
+	width: 100%;
+}
+
+@keyframes slide {
+	0% {margin-left: 0;}
+	0% {margin-left: 0;}
+	20% {margin-left: 0;}
+	
+	25% {margin-left: -100%;}
+	45% {margin-left: -100%;}
+	
+	50% {margin-left: -200%;}
+	70% {margin-left: -200%;}
+	
+	75% {margin-left: -300%;}
+	100% {margin-left: -300%;}
+}
+header{
+	color: #000;
+	background-color: rgb(238, 238, 238);
+	height: 70px;
+	margin: 0 0;
+	display: flex;
+	flex-direction: row;
+}	
+header h1{
+	width: 40%;
+
+	height: 100%;
+}
+nav{
+	display: flex;
+	flex-direction: row;
+	width: 60%;
+	gap: 4rem;
+	align-items: center;
+	height: 100%;
+	
+}
+nav li{
+	height: 100%;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+nav li:hover{
+	background-color: #000;
+	color: red;
+	cursor: pointer;
+	transition: 1s;
+}
+
+#button{
+	
+	background-color: rgb(252, 45, 45);
+	width: 10%;
+	height: 3rem;
+	padding: 8px;
+	border-radius: 19px;
+	border-width: 3px;
+	margin: auto;
+	margin-top: 33px;
+	text-align: center;
+	cursor: pointer;
+}
+.destac > h1{
+	
+	margin-top: 6rem;
+	margin-bottom: 2rem;
+
+
+}
+.new-amsterdam-regular {
+	font-family: "New Amsterdam", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+
+  }
+  
+.produ{
+	
+	width: 95%;
+	height: 700px;
+	margin: auto;	
+	list-style: none;
+	margin-bottom: 6rem;
+	display: grid;
+	gap: 60px;
+	grid-template-columns: 5fr 5fr;
+	
+	
+}
+
+
+.a1{
+	background-color: aquamarine;
+	background-image: url(lambor.jfif);
+	background-size: cover;
+	background-position: center center;
+	cursor: pointer;
+}
+.a2{
+	background-color: black;
+	background-image: url(lambri.avif);
+	background-size: cover;
+	cursor: pointer;
+
+}
+.a3{
+	background-image: url(piensala-dos-veces.png);
+
+	background-size: cover;
+	background-color: aqua;
+	cursor: pointer;
+	background-position: center center;
+
+}
+.a4{
+	background-image: url(lamoor.webp);
+	background-size: cover;
+	background-color: blue;
+	cursor: pointer;
+
+}
+
+
+footer{
+	background-color: #000;
+	margin:0;
+	border: solid red 2px;
+	color: #fff;
+}
+
+
+main{
+	
+	width: 66%;
+	margin: auto;
+	margin-top: 0;
+}	
+.carte > main{
+
+	width: auto;
+	background-image: url(aventados.jpg);
+
+	background-repeat: no-repeat;
+
+
+text-align: center;
+background-size: cover;
+height: 80vh;
+
+}
+#bit{
+	
+	background-color: rgb(69, 69, 69);
+	width: 20%;
+	height: 3rem;
+	padding: 8px;
+	border-radius: 19px;
+	border-width: 3px;
+	margin: auto;
+	margin-top: 30px;
+	text-align: center;
+	cursor: pointer;
+}
+
+
+
+body{
+background-color: rgb(255, 255, 255);
+
+}
+
+  
+  
+  .Servicios{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	width: 66%;
+	margin: 1rem auto;
+	gap: 1rem;
+	margin-bottom: 10%;
+  }
+  
+  .card{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	border-radius: 8px;
+	/* box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+	padding: 0 0.5rem; */
+	/* PEndientes */
+  }
+  
+  .card-title{
+	text-align: center;
+	font-size: 1.8rem;
+	background-color:rgb(120, 119, 119);
+	color: #fff;
+  }
+  
+  .card p{
+	font-size: 1.2rem;
+	padding: 0 1rem;
+	margin: 1rem 0;
+  }
+  
+  .contenedor-imagen{
+	width: 100%;
+	height: 20rem;
+	overflow: hidden;
+	border-radius: 10% 10% 0 0 ;
+  }
+  
+  .imagen-carta{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center center;
+  }
+  
+  .imagen-carta:hover{
+	transform: scale(1.2);
+	cursor: pointer;
+	transition: 1s;
+  }
+  
+  .titulo{
+	background-color: #ea1d2c;
+	color: #fff;
+	height: 6rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 1rem 0;
+  }
+  
+  .card-footer{
+	background-color: rgb(120, 119, 119);
+	color: #fff;
+	width: max-content;
+	border-radius: 10%;
+	font-weight: 700;
+	
+  }
+
+  .footer-main{
+	height: 250px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	border-bottom: #fff solid 1px;
+	
+  }
+  
+  .footer-main section{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+  
+  }
+  
+  section ul{
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 2rem;
+	height: 100%;
+	margin-top: 1rem;
+  }
+

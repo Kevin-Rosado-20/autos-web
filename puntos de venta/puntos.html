@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concesionarios</title>
+    <link rel="stylesheet" href="Puntos.CSS">
+</head>
+
+<body>
+    <!-- Encabezado con logo y menú de navegación -->
+    <header>
+        <div class="logo">
+            <a href="../inicio_pagina_nueva/inicio.html"> <img
+                    src="imagenes-toyota/logo_toyota_svg.svg" alt="Toyota Logo"></a>
+        </div>
+        <nav>
+
+            <ul>
+                <li><a href="../index.html">Vehículos</a></li>
+                <li><a href="../contactanos/contactanos.html">Contactanos</a></li>
+               
+
+
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Imagen grande centrada (reemplaza la API) -->
+    <div class="mapa">
+        <img src="imagenes-toyota/Captura de pantalla 2024-10-30 101958.png" alt="Imagen grande">
+    </div>
+
+
+    <!-- Lista de concesionarios / ciudades -->
+    <div class="concesionarios">
+        <ul class="ciudad-list">
+            <li data-imagen="imagenes-toyota/Bogota-toyota-Consecionario.webp" data-telefono="(601) 3681488"
+                data-direccion="Cll.13 No.43-64"
+                data-horario="	Lunes a viernes de 8:00 a.m. a 6:00 p.m. Sábados de 9:00 a.m. a 4:00 p.m.">Bogota</li>
+            <li data-imagen="imagenes-toyota/toyota-Medellin-con.jpg" data-telefono="(604) 4441121"
+                data-direccion="Cra.50 No.38-50 Palace"
+                data-horario="	L-V: 6:30 a.m a 6:30 p.m / S: 7:30 a.m a 1:00 p.m">Medellin</li>
+            <li data-imagen="imagenes-toyota/Santa Marta-toyota-con.jpg" data-telefono="(605) 4217921"
+                data-direccion="Cra.4a No.31 - 09"
+                data-horario="	L-V: 7:30 a.m a 12:00 p.m y 2:00 p.m 6:00 p.m / S: 8:00 a.m a 12:15 p.m">Santa Marta</li>
+        </ul>
+
+        <!-- Información que aparecerá debajo de los botones -->
+        <div class="info">
+            <p id="telefono"></p>
+            <p id="direccion"></p>
+            <p id="horario"></p>
+        </div>
+    </div>
+
+    <!-- Fondo oscuro detrás del modal -->
+    <div class="fondo-oscuro" id="fondoOscuro"></div>
+
+    <!-- Ventana flotante para las imágenes -->
+    <div class="flotante" id="flotante">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <img src="" id="flotanteImagen" alt="Imagen del concesionario">
+    </div>
+
+
+
+   
+
+    <footer class="footer-main ">
+        <section>
+            <h4>©Copyright Derechos reservados Diseño Web I CBN</h4>
+        </section>
+        <section>
+            <h1>Contacto e Informacion</h1>
+            <ul>
+                <li><strong>Contacto: </strong> 301 000 0000</li>
+                <li><strong>Email: </strong> miempresa@gmail.com</li>
+                <li><strong>Dirección: </strong> Cll 40 # 14-43</li>
+                <li><strong>Fijo: </strong> 605 4556677</li>
+            </ul>
+        </section>
+        <section>
+            <h1>Redes sociales</h1>
+            <ul>
+                <a href="https://www.facebook.com/ToyotaColombia">
+                    <li><img src="imagenes-toyota/facebook_icon.svg" alt=""></li>
+                </a>
+                <a href="https://www.instagram.com/toyotacolombia/">
+                    <li><img src="imagenes-toyota/instagram_icon.svg" alt=""></li>
+                </a>
+                <a href="https://www.youtube.com/user/ToyotaenColombia">
+                    <li><img src="imagenes-toyota/youtube_icon.svg" alt=""></li>
+                </a>
+                <a href="https://x.com/ToyotaCol">
+                    <li><img src="imagenes-toyota/Logo_X_.svg" alt=""></li>
+                </a>
+            </ul>
+        </section>
+        </section>
+    </footer>
+    <footer class="monserrat">
+        <h4 style="text-align: center;">©Copyright Desarrollo Grupo B</h4>
+    </footer>
+</body>
+<script src="Puntos.JS"></script>
+</html>

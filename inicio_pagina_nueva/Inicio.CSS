@@ -1,0 +1,369 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4f4f4;
+    padding: 10px 20px;
+    position: fixed; /* Fijo */
+    top: 0; /* Siempre pegado a la parte superior */
+    left: 0;
+    width: 100%; /* Ocupa todo el ancho */
+    z-index: 1000; /* Para asegurarte de que se superpone sobre otros elementos */
+}
+
+header .logo img {
+    width: 250px;
+    padding-left: 50px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: red;
+}
+
+/* Slider */
+.slider {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider .slide {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 1s ease-in-out;
+    opacity: 0;
+}
+
+.slider .slide.active {
+    opacity: 1;
+}
+
+/* Botón de cotización */
+.cotizacion {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Sección de destacados */
+.destacados {
+    padding: 50px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.destacados h2 {
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.destacados-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 80%;
+    margin: auto;
+}
+
+.destacado {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.destacado img {
+    width: 100%;
+    height: 78%;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border-bottom: solid #fff 2px;
+}
+
+footer h1 {
+    color: #ffcc00;
+}
+
+section ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    height: 100%;
+    margin-top: 0px;
+}
+
+footer section:nth-child(3) ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row; /* Disposición vertical para los íconos */
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Espaciado entre los íconos */
+    margin-top: 0px;
+}
+
+section ul img {
+    width: 40px;
+}
+
+/* Estilos del modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto; /* Permitir scroll si es necesario */
+}
+
+.modal-content {
+    background-color: white;
+    margin: auto;
+    padding: 0;
+    border-radius: 10px;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    max-height: 90vh; /* Limitar altura para evitar desbordamiento */
+    overflow-y: auto; /* Habilitar scroll solo dentro del modal si es necesario */
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+}
+
+.open-modal-btn {
+    padding: 10px 20px;
+    background-color: #d50000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.open-modal-btn:hover {
+    background-color: #b20000;
+}
+
+/* Contenedor principal */
+.container {
+    display: flex;
+    max-width: 100%;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    flex-direction: row;
+}
+
+.left {
+    width: 50%;
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left img {
+    width: 100%;
+    height: 100%;
+}
+
+.right {
+    width: 50%;
+    padding: 40px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 15px;
+    background-color: rgb(252, 45, 45);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b20000;
+}
+
+/* Media query para pantallas pequeñas */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .left img {
+        width: 100%;
+        height: auto;
+    }
+
+    .right {
+        padding: 20px;
+    }
+
+    .modal-content {
+        width: 90%; /* Modal más estrecho para pantallas pequeñas */
+    }
+}
+
+/* Ajuste para que el modal y el botón se ajusten al hacer zoom */
+@media (max-width: 600px) {
+    header {
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    header .logo {
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    header .logo img {
+        width: 200px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .destacados-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin: 10px;
+    }
+
+    .destacado {
+        padding: 10px;
+    }
+
+    /* Ajustar el tamaño de la imagen en el slider */
+    .slider {
+        width: 100%;
+        height: 150px; /* Se ajusta dinámicamente al contenido */
+        overflow: hidden;
+    }
+
+    .slider img {
+        width: 100%; /* Ocupa todo el ancho disponible */
+        height: auto; /* Mantiene la proporción de la imagen */
+        display: block; /* Asegura que la imagen se muestre */
+        object-fit: cover; /* Cubre el contenedor sin deformarse */
+    }
+
+    /* Ajuste del modal en pantallas pequeñas */
+    .modal-content {
+        width: 90%;
+    }
+
+    /* Ajuste del botón */
+    .open-modal-btn {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 10px;
+    }
+
+    section ul {
+        margin-top: -10px;
+        gap: 10px;
+        margin-bottom: 4rem;
+    }
+}

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Exhibición de Autos</title>
+    <link rel="stylesheet" href="proye.css">
+
+</head>
+
+<body>
+
+    <!-- Menú de Navegación -->
+    <header>
+        <div class="logo">
+            <a href="inicio_pagina_nueva/inicio.html"> <img
+                    src="imagenes_proyec/logo_toyota_svg.svg" alt="Toyota Logo"> </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showAll()">Ver Todos</a></li>
+                <li class="dropdown">
+                    <a href="#">Categorías</a>
+                    <ul class="dropdown-content">
+                        <li><a href="#" onclick="showCategory('lamborghini')">Lamborghini</a></li>
+                        <li><a href="#" onclick="showCategory('toyota')">Toyota</a></li>
+                        <li><a href="#" onclick="showCategory('Porsche')">Porsche</a></li>
+                    </ul>
+                </li>
+
+                <ul>
+                    <li><a href="contactanos/contactanos.html">Contactanos</a></li>
+                    <li><a href="puntos de Venta/puntos.html">Puntos de Venta</a></li>
+
+
+                </ul>
+
+        </nav>
+    </header>
+
+    <div class="showroom-container" id="inicio">
+        <h1>Exhibición de Autos</h1>
+
+        <!-- opcion Lamborghini -->
+        <div class="card-container category" id="lamborghini">
+            <div class="car-card">
+                <img src="imagenes_proyec/Evo_Spyder-Azul-cielo.png" alt="Evo Spyder">
+                <h3>Evo Spyder</h3>
+                <p> Tiene un motor V10 de 5.2 litros, acelera de 0 a 100 km/h en 3.1
+                    segundos y ofrece una emocionante experiencia de conducción al aire libre.</p>
+                <a href="todos los coches/lamborghini/evo spyder/evo_spyder.html"><button
+                        onclick="openPaymentOptions('Evo Spyder')"> Más Información</button></a>
+            </div>
+
+            <div class="car-card">
+                <img src="imagenes_proyec/STO-Gris.png" alt="STO">
+                <h3> STO</h3>
+                <p>Cuenta con un motor V10 de 5.2 litros, acelera de 0 a 100 km/h en 3.0 segundos y está diseñado para
+                    un rendimiento óptimo en pista.</p>
+                <a href="todos los coches/lamborghini/sto/sto.html"> <button
+                        onclick="openPaymentOptions('STO')">Más Información
+                    </button></a>
+            </div>
+
+            <div class="car-card">
+                <img src="imagenes_proyec/Tecnica-Naranja.png" alt="Tecnica">
+                <h3>Tecnica</h3>
+                <p>Tiene un motor V10 de 5.2 litros, acelera de 0 a 100 km/h en 3.2 segundos y combina diseño
+                    aerodinámico con un enfoque en la experiencia de conducción.</p>
+                <a href="todos los coches/lamborghini/tecnica/tecnica.html"> <button
+                        onclick="openPaymentOptions('Tecnica')">Más Información
+                    </button></a>
+            </div>
+
+            <div class="car-card">
+                <img src="imagenes_proyec/Urus_SE-Morado.png" alt="Urus SE">
+                <h3>Urus SE</h3>
+                <p>Combina el rendimiento de un superdeportivo con la versatilidad de un SUV de lujo.</p>
+
+                <a href="todos los coches/lamborghini/urus se/urus_se.html"><button
+                        onclick="openPaymentOptions('Urus SE')">Más Información</button></a>
+
+
+            </div>
+            <div class="car-card">
+                <img src="imagenes_proyec/Sterrato-Blanco.png" alt="Sterrato">
+                <h3>Sterrato</h3>
+                <p>Con motor V10 de 5.2L, acelera de 0 a 100 km/h en 3.4 segundos, combinando potencia y capacidad
+                    todoterreno.</p>
+
+                <a href="todos los coches/lamborghini/sterrato/sterrato.html"><button
+                        onclick="openPaymentOptions('Sterrato')">Más Información</button></a>
+
+
+            </div>
+            <div class="car-card">
+                <img src="imagenes_proyec/Revuleto-Rojo.png" alt="Revuelto">
+                <h3>Revuelto</h3>
+                <p>Tiene un motor V12 híbrido de 6.5L, acelera de 0 a 100 km/h en 2.5 segundos, ofreciendo máxima
+                    potencia con tecnología híbrida.</p>
+
+                <a href="todos los coches/lamborghini/revuelto/revuelto.html"><button
+                        onclick="openPaymentOptions('Revuelto')">Más Información</button></a>
+
+
+            </div>
+        </div>
+
+        <!-- opcion Toyota -->
+        <div class="card-container category" id="toyota">
+
+            <div class="car-card">
+                <img src="imagenes_proyec/Hilux-Rojo.png" alt="">
+                <h3>Hilux</h3>
+                <p>Con motor turbodiésel 2.8L, acelera de 0 a 100 km/h en 10.5 segundos, ofreciendo potencia y tracción
+                    4x4 para terrenos difíciles.</p>
+                <a href="todos los coches/toyota/hilux/hilux.html"> <button
+                        onclick="openPaymentOptions('Hilux')">Más Información</button></a>
+            </div>
+            <div class="car-card">
+                <img src="imagenes_proyec/4.png" alt="">
+                <h3>4Runner</h3>
+                <p> Cuenta con un motor V6 de 4.0L, acelera de 0 a 100 km/h en 7.5 segundos, y ofrece tracción 4x4 para
+                    un rendimiento todoterreno excepcional.</p>
+                <a href="todos los coches/toyota/4runner/4runner.html"> <button
+                        onclick="openPaymentOptions('4Runner')">Más Información</button></a>
+            </div>
+            <div class="car-card">
+                <img src="imagenes_proyec/Retoque-YARIS-AZUL-GRISACEO.png" alt="Toyota Tacoma">
+                <h3>Yaris</h3>
+                <p> Ofrece un estilo dinámico y compacto, complementado por un rendimiento eficiente y tecnología
+                    avanzada para una conducción ágil y divertida.</p>
+                <a href="caracteristicas_coche/caracteristicas.html"><button
+                        onclick="openPaymentOptions('Yaris')">Más Información</button></a>
+            </div>
+        </div>
+
+        <!-- opcion Porsche -->
+        <div class="card-container category" id="Porsche">
+            <div class="car-card">
+                <img src="imagenes_proyec/Chayanne_Coupe-Azul.png" alt="">
+                <h3>Chayanne Coupe</h3>
+                <p>Un SUV de alta gama con diseño dinámico y motor potente, perfecto para quienes buscan elegancia y
+                    versatilidad.</p>
+                <a href="todos los coches/porsche/cayenne coupe/coupe.html"> <button
+                        onclick="openPaymentOptions('Chayanne Coupe')">Más Información</button></a>
+            </div>
+            <div class="car-card">
+                <img src="imagenes_proyec/718-Amarillo.png" alt="">
+                <h3>718</h3>
+                <p>Un roadster ágil y ligero, diseñado para ofrecer una experiencia de conducción emocionante en
+                    carreteras sinuosas.</p>
+                <a href="todos los coches/porsche/718/718.html"> <button
+                        onclick="openPaymentOptions('Porsche 718')">Más Información</button></a>
+            </div>
+            <div class="car-card">
+                <img src="imagenes_proyec/Macan-Blanco.png" alt="">
+                <h3>Macan</h3>
+                <p>Un SUV compacto deportivo, combina lujo y rendimiento con un manejo ágil, ideal para la ciudad y
+                    viajes largos.</p>
+                <a href="todos los coches/porsche/macan/macan.html"> <button
+                        onclick="openPaymentOptions('Macan')">Más Información</button></a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script>
+        function showCategory(category) {
+            const categories = document.querySelectorAll('.category');
+            categories.forEach(cat => {
+                if (cat.id === category) {
+                    cat.style.display = 'flex';
+                } else {
+                    cat.style.display = 'none';
+                }
+            });
+        }
+
+        function showAll() {
+            const categories = document.querySelectorAll('.category');
+            categories.forEach(cat => {
+                cat.style.display = 'flex';
+            });
+        }
+
+        function openPaymentOptions(model) {
+            document.getElementById('car-model').innerText = model;
+
+            document.querySelector('.showroom-container').style.display = 'none';
+        }
+
+        function closePaymentOptions() {
+
+            document.querySelector('.showroom-container').style.display = 'block';
+        }
+    </script>
+
+
+
+
+</body>
+
+<footer class="footer-main monserrat">
+    <section>
+        <h4>©Copyright Derechos reservados Diseño Web I CBN</h4>
+    </section>
+    <section>
+        <h1>Contacto e Informacion</h1>
+        <ul>
+            <li><strong>Contacto: </strong> 301 000 0000</li>
+            <li><strong>Email: </strong> miempresa@gmail.com</li>
+            <li><strong>Dirección: </strong> Cll 40 # 14-43</li>
+            <li><strong>Fijo: </strong> 605 4556677</li>
+        </ul>
+    </section>
+    <section>
+        <h1>Redes sociales</h1>
+        <ul>
+            <a href="https://www.facebook.com/ToyotaColombia">
+                <li><img src="imagenes_proyec/facebook_icon.svg" alt=""></li>
+            </a>
+            <a href="https://www.instagram.com/toyotacolombia/">
+                <li><img src="imagenes_proyec/instagram_icon.svg" alt=""></li>
+            </a>
+            <a href="https://www.youtube.com/user/ToyotaenColombia">
+                <li><img src="imagenes_proyec/youtube_icon.svg" alt=""></li>
+            </a>
+            <a href="https://x.com/ToyotaCol">
+                <li><img src="imagenes_proyec/Logo_X_.svg" alt=""></li>
+            </a>
+        </ul>
+    </section>
+</footer>
+<footer class="fot">
+    <h4 style="text-align: center;">©Copyright Desarrollo Grupo B</h4>
+</footer>
+
+</html>
